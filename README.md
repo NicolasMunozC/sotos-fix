@@ -1,10 +1,11 @@
 # Bug: desborde horizontal en mobile en la página de producto (`/l/:id`) de web.sotos.app
 
-> **Cómo usar este documento:** está pensado para copiarse y pegarse completo como prompt del agente que tiene acceso al código del frontend, o para pasárselo junto con el repositorio. Explica el error, su causa ya diagnosticada y la solución verificada, sin necesidad de más contexto.
+> **Cómo usar este documento:** la forma de usarlo es enviarle al agente el mensaje corto de abajo; no hace falta nada más, porque el agente va a leer el README desde el repositorio.
 
-**Prompt sugerido:**
+**Mensaje para el agente (copiar y pegar):**
 
-> Lee este documento completo y aplicá la corrección en el código del frontend de `web.sotos.app` siguiendo los pasos; al terminar reportá lo que pide la sección "Qué reportar".
+> Lee el README de este repositorio: https://github.com/NicolasMunozC/sotos-fix
+> Describe un bug de layout en mobile en la página de producto de web.sotos.app (desborde horizontal en iPhone), con la causa ya diagnosticada y la solución verificada. Aplicá la corrección en el código del frontend siguiendo los pasos del README y, al terminar, reportá lo que pide la sección "Qué reportar".
 
 ---
 
